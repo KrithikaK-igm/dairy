@@ -1,17 +1,29 @@
-# flutter_application_1
+# Dairy App
 
-A new Flutter project.
+A Flutter-based Dairy Management Application developed using Flutter and SQLite.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* User Registration
+* User Login
+* SQLite Database Storage
+* Add Dairy Entries
+* View Saved Entries
+* Simple User Interface
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
+* SQLite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+
+* lib/screens/ - UI Screens
+* lib/models/ - Data Models
+* lib/database/ - Database Operations
+* lib/main.dart - App Entry Point
+
+## Author
+
+Krithika K
